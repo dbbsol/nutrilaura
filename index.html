@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Laura Vieira | Nutricionista em Porto Alegre</title>
+<meta name="claude:search" content="Landing page da nutricionista Laura Vieira, com visual feminino em tons de laranja, creme e manteiga. Apresenta a abordagem sem terrorismo alimentar, como funciona a consulta e um convite para agendar. Parecida com um site de marca pessoal de nutrição.">
+<meta name="description" content="Nutrição com equilíbrio e autocuidado, sem terrorismo alimentar. Agende sua consulta com a nutricionista Laura Vieira.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --cream:#FFF7E3;
+  --butter:#FFEFA6;
+  --sun:#FFB43A;
+  --orange:#F27A1A;
+  --ember:#D9500F;
+  --berry:#C8205F;
+  --cocoa:#2E1A12;
+  --ink:#4A2E20;
+  --display:'Anton',Impact,sans-serif;
+  --sans:'Bricolage Grotesque','Helvetica Neue',Arial,sans-serif;
+  --serif:'Cormorant Garamond',Georgia,serif;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--berry);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+.star{display:inline-block;color:var(--butter)}
+
+/* nav */
+nav{position:absolute;top:0;left:0;right:0;z-index:5;padding-top:env(safe-area-inset-top,0px)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:84px}
+.mark{display:flex;flex-direction:column;line-height:1;text-decoration:none;color:var(--cream)}
+.mark b{font-family:var(--display);font-weight:400;font-size:1.9rem;letter-spacing:.02em}
+.mark span{font-family:var(--serif);font-size:.82rem;letter-spacing:.42em;margin-top:4px}
+.pill{font-weight:700;font-size:.92rem;text-decoration:none;padding:12px 24px;border-radius:999px;background:var(--cream);color:var(--ember);transition:transform .3s,box-shadow .3s}
+.pill:hover{transform:translateY(-2px);box-shadow:0 12px 30px -10px rgba(46,26,18,.5)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:var(--cream);padding:150px 0 120px;
+  background:
+   radial-gradient(60% 70% at 85% 10%,#FFD27A 0%,transparent 60%),
+   radial-gradient(50% 60% at 10% 90%,#C8205F 0%,transparent 65%),
+   linear-gradient(135deg,#F27A1A 0%,#FF9A2E 45%,#FFB43A 100%);
+  animation:flow 14s ease-in-out infinite alternate;background-size:140% 140%}
+@keyframes flow{to{background-position:100% 60%}}
+.hero::before{content:'';position:absolute;inset:0;pointer-events:none;opacity:.35;mix-blend-mode:soft-light;
+  background:repeating-radial-gradient(ellipse at 30% 120%,transparent 0 22px,rgba(255,255,255,.55) 23px 24px,transparent 25px 46px)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hello{font-family:var(--display);font-weight:400;font-size:clamp(3.4rem,9vw,7.6rem);line-height:.92;letter-spacing:.005em;text-transform:uppercase;color:var(--butter);margin-bottom:26px;text-shadow:0 6px 40px rgba(150,40,0,.25)}
+.hello small{display:block;font-family:var(--serif);font-style:italic;text-transform:none;font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:0;color:var(--cream);margin-bottom:12px;text-shadow:none}
+.tagline{display:inline-block;background:var(--berry);color:var(--cream);font-weight:700;font-size:.95rem;padding:7px 18px;border-radius:999px;transform:rotate(-2deg);margin-bottom:26px;box-shadow:0 10px 30px -10px rgba(120,0,40,.6)}
+.hero p.lead{font-size:1.28rem;max-width:30em;color:#fff;margin-bottom:34px;font-weight:500}
+.btn{display:inline-flex;align-items:center;gap:12px;font-family:var(--sans);font-weight:800;font-size:1rem;text-decoration:none;color:var(--ember);background:var(--butter);padding:18px 34px;border-radius:999px;box-shadow:0 18px 50px -16px rgba(80,20,0,.55);transition:transform .35s,box-shadow .35s}
+.btn:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 24px 60px -16px rgba(80,20,0,.65)}
+.btn.dark{background:var(--cocoa);color:var(--butter)}
+.crn{margin-top:22px;font-family:var(--serif);font-size:1.05rem;letter-spacing:.04em;color:var(--cream);opacity:.92}
+
+/* retrato em arco */
+.arch{position:relative;justify-self:center;width:min(340px,80%);aspect-ratio:3/4.2;border-radius:999px 999px 28px 28px;
+  background:linear-gradient(180deg,rgba(255,247,227,.28),rgba(255,247,227,.08));border:1.5px solid rgba(255,247,227,.65);
+  display:grid;place-items:center;overflow:hidden;box-shadow:0 40px 90px -30px rgba(90,20,0,.55)}
+.arch img{width:100%;height:100%;object-fit:cover;display:block}
+.arch .lv{text-align:center;color:var(--cream)}
+.arch .lv b{font-family:var(--display);font-weight:400;font-size:6rem;line-height:1;display:block}
+.arch .lv span{font-family:var(--serif);letter-spacing:.5em;font-size:.9rem}
+.spark{position:absolute;color:var(--butter);font-size:2.2rem;animation:tw 3.2s ease-in-out infinite}
+.spark.s1{top:-6%;right:2%}.spark.s2{bottom:12%;left:-8%;font-size:1.6rem;animation-delay:1s}.spark.s3{top:34%;right:-9%;font-size:1.2rem;animation-delay:2s}
+@keyframes tw{50%{transform:scale(1.35) rotate(15deg);opacity:.6}}
+
+/* faixa */
+.band{background:var(--cocoa);color:var(--butter);overflow:hidden;white-space:nowrap;padding:16px 0}
+.band div{display:inline-block;animation:run 38s linear infinite;font-family:var(--display);font-size:1.25rem;letter-spacing:.06em;text-transform:uppercase}
+.band span{margin:0 22px}
+.band i{font-style:normal;color:var(--sun)}
+@keyframes run{to{transform:translateX(-50%)}}
+
+/* seções */
+section.s{padding:112px 0}
+h2{font-family:var(--sans);font-weight:800;font-size:clamp(2rem,4.4vw,3.4rem);line-height:1.05;letter-spacing:-.035em;color:var(--cocoa);margin-bottom:20px;max-width:15em}
+h2 em{font-family:var(--serif);font-weight:500;font-style:italic;letter-spacing:-.01em;color:var(--ember)}
+.intro{max-width:34em;font-size:1.12rem;margin-bottom:52px}
+
+/* dores */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.q{position:relative;padding:34px 28px 30px;border-radius:26px;background:#fff;border:1px solid rgba(242,122,26,.22);box-shadow:0 24px 60px -34px rgba(217,80,15,.45)}
+.q:nth-child(2){background:var(--orange);color:var(--cream);border-color:transparent;transform:translateY(22px)}
+.q:nth-child(2) h3{color:var(--butter)}
+.q h3{font-family:var(--sans);font-weight:800;font-size:1.5rem;line-height:1.12;letter-spacing:-.03em;color:var(--ember);margin-bottom:12px}
+.q .star{position:absolute;top:18px;right:22px;color:var(--sun);font-size:1.3rem}
+.q p{font-size:.98rem}
+
+/* abordagem */
+.approach{background:linear-gradient(180deg,var(--cream),var(--butter))}
+.ap-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.ap-list{display:grid;gap:0}
+.ap{display:grid;grid-template-columns:54px 1fr;gap:20px;padding:28px 0;border-top:1.5px solid rgba(46,26,18,.18)}
+.ap:last-child{border-bottom:1.5px solid rgba(46,26,18,.18)}
+.ap .ic{width:54px;height:54px;border-radius:50%;background:var(--orange);color:var(--butter);display:grid;place-items:center;font-size:1.5rem}
+.ap h3{font-weight:800;font-size:1.3rem;letter-spacing:-.025em;color:var(--cocoa);margin-bottom:4px}
+.ap p{font-size:1rem}
+.big{font-family:var(--serif);font-style:italic;font-size:clamp(2rem,3.6vw,2.9rem);line-height:1.12;color:var(--ember);margin-top:12px}
+
+/* para quem */
+.who{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 40px;list-style:none;margin-top:8px}
+.who li{display:flex;gap:14px;align-items:flex-start;font-size:1.06rem;padding:16px 0;border-bottom:1px solid rgba(242,122,26,.3)}
+.who li::before{content:'✦';color:var(--orange);flex:none;font-size:1.1rem;line-height:1.5}
+
+/* sobre */
+.about{background:var(--cocoa);color:#F3E3C8;position:relative;overflow:hidden}
+.about::before{content:'';position:absolute;right:-180px;top:-180px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(242,122,26,.45),transparent 68%)}
+.about .wrap{position:relative}
+.about h2{color:var(--butter)}.about h2 em{color:var(--sun)}
+.about p{max-width:36em;margin-bottom:16px;font-size:1.1rem}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.facts span{font-weight:700;font-size:.9rem;padding:10px 20px;border-radius:999px;border:1.5px solid rgba(255,239,166,.5);color:var(--butter)}
+
+/* passos */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:st}
+.st{position:relative;padding:30px 24px;border-radius:24px;background:#fff;border:1px solid rgba(242,122,26,.22);counter-increment:st}
+.st::before{content:counter(st);font-family:var(--display);font-size:3rem;line-height:1;color:var(--sun);display:block;margin-bottom:10px}
+.st h3{font-weight:800;font-size:1.15rem;letter-spacing:-.02em;color:var(--cocoa);margin-bottom:6px}
+.st p{font-size:.95rem}
+
+/* cta */
+.cta{position:relative;overflow:hidden;text-align:center;color:var(--cream);padding:120px 0;
+  background:radial-gradient(60% 80% at 20% 0%,#C8205F 0%,transparent 60%),linear-gradient(135deg,#F27A1A,#FFB43A)}
+.cta h2{color:var(--butter);margin:0 auto 18px;max-width:12em;font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.005em;font-size:clamp(2.8rem,7vw,5.6rem);line-height:.96}
+.cta p{max-width:30em;margin:0 auto 36px;font-size:1.18rem;color:#fff;font-weight:500}
+.cta .small{margin:22px auto 0;font-family:var(--serif);font-size:1.05rem;letter-spacing:.04em}
+
+footer{background:var(--cocoa);color:#CDB79C;padding:34px 0 calc(34px + env(safe-area-inset-bottom,0px));font-size:.9rem}
+.ft{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.ft a{text-decoration:none;color:var(--butter)}
+
+@media(max-width:900px){
+  .hero{padding:130px 0 90px}
+  .hero-grid,.ap-grid{grid-template-columns:1fr;gap:48px}
+  .arch{order:-1;width:min(240px,66%)}
+  .quotes,.steps{grid-template-columns:1fr}
+  .q:nth-child(2){transform:none}
+  .who{grid-template-columns:1fr}
+  section.s{padding:80px 0}
+}
+@media(max-width:560px){.wrap{padding:0 20px}.pill{padding:10px 18px;font-size:.85rem}.mark b{font-size:1.6rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav">
+    <a href="#" class="mark"><b>LV</b><span>nutricionista</span></a>
+    <a href="#agenda" class="pill">Agendar consulta</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="tagline">tua nova nutri</p>
+      <h1 class="hello"><small>Prazer, eu sou a</small>Laura Vieira</h1>
+      <p class="lead">Te ajudo a viver com mais equilíbrio e autocuidado, sem terrorismo alimentar. Comer bem pode ser leve, gostoso e caber na tua vida real.</p>
+      <a href="#agenda" class="btn">Quero agendar meu horário ✦</a>
+      <p class="crn">Nutricionista · CRN2 21640 · Formada pela UFCSPA</p>
+    </div>
+    <div class="arch">
+      <!-- Para usar uma foto da Laura, troque o bloco .lv por: <img src="data:image/jpeg;base64,..." alt="Laura Vieira, nutricionista"> -->
+      <div class="lv"><b>LV</b><span>nutricionista</span></div>
+      <span class="spark s1">✦</span><span class="spark s2">✦</span><span class="spark s3">✦</span>
+    </div>
+  </div>
+</header>
+
+<div class="band" aria-hidden="true"><div>
+  <span>sem terrorismo alimentar</span><i>✦</i><span>equilíbrio de verdade</span><i>✦</i><span>autocuidado</span><i>✦</i><span>nunca é tarde demais</span><i>✦</i><span>comida sem culpa</span><i>✦</i>
+  <span>sem terrorismo alimentar</span><i>✦</i><span>equilíbrio de verdade</span><i>✦</i><span>autocuidado</span><i>✦</i><span>nunca é tarde demais</span><i>✦</i><span>comida sem culpa</span><i>✦</i>
+</div></div>
+
+<section class="s" id="dores">
+  <div class="wrap">
+    <h2>Tu já passou por <em>isso?</em></h2>
+    <p class="intro">Se alguma destas frases parece escrita sobre ti, a gente tem muito o que conversar. E tem solução que não começa com proibição.</p>
+    <div class="quotes">
+      <div class="q"><span class="star">✦</span><h3>Passa a semana tentando compensar o fim de semana</h3><p>Come de tudo no sábado, se pune na segunda. Esse vai e volta cansa, e talvez seja um ciclo que dificulta a tua relação com a comida. Dá para quebrar.</p></div>
+      <div class="q"><span class="star">✦</span><h3>Acha que já é tarde demais para mudar</h3><p>Nunca é. Cada ajuste pequeno conta, e o melhor ponto de partida é o de hoje, do jeito que tu está.</p></div>
+      <div class="q"><span class="star">✦</span><h3>Fica com medo de errar em cada refeição</h3><p>Culpa não emagrece e não nutre. A gente troca o medo por informação e por escolhas que fazem sentido para ti.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s approach" id="abordagem">
+  <div class="wrap ap-grid">
+    <div>
+      <h2>Nutrição que <em>cuida</em> sem assustar</h2>
+      <p class="intro" style="margin-bottom:0">Aqui ninguém vai te dar uma lista de proibições. A ideia é construir, junto contigo, uma alimentação que te dê energia, te faça bem e caiba na rotina.</p>
+      <p class="big">Teu valor não depende do número na balança.</p>
+    </div>
+    <div class="ap-list">
+      <div class="ap"><div class="ic">✦</div><div><h3>Comida de verdade, com prazer</h3><p>Petisco saudável, brunch, café da manhã com proteína: alternativas gostosas que cabem na tua vida, do dia a dia aos momentos especiais.</p></div></div>
+      <div class="ap"><div class="ic">✦</div><div><h3>Uma relação mais leve com a comida</h3><p>Entender fome, vontade e emoção para parar de se punir e comer com mais tranquilidade.</p></div></div>
+      <div class="ap"><div class="ic">✦</div><div><h3>Autocuidado além do prato</h3><p>Fibras, intestino, pele, treino e rotina. A alimentação como parte de um cuidado maior contigo.</p></div></div>
+      <div class="ap"><div class="ic">✦</div><div><h3>Um plano que é teu</h3><p>Nada de modelo pronto. Cada atendimento considera tua rotina, teus gostos e teus objetivos.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="paraquem">
+  <div class="wrap">
+    <h2>Esse espaço é <em>pra ti</em> que quer</h2>
+    <ul class="who">
+      <li>Comer melhor sem viver de dieta restritiva</li>
+      <li>Parar o efeito sanfona entre culpa e exagero</li>
+      <li>Ter mais energia e disposição durante o dia</li>
+      <li>Entender o que a tua alimentação faz pelo teu corpo</li>
+      <li>Cuidar da saúde e da estética de forma leve</li>
+      <li>Saber o que comer, sem precisar contar tudo</li>
+    </ul>
+  </div>
+</section>
+
+<section class="s about" id="laura">
+  <div class="wrap">
+    <h2>Oi, eu sou a <em>Laura</em></h2>
+    <p>Sou nutricionista e acredito que cuidar da alimentação não precisa vir com medo, culpa ou regras impossíveis. Meu trabalho é te mostrar que dá para ter equilíbrio sem abrir mão do prazer de comer.</p>
+    <p>Nos meus conteúdos eu falo de tudo isso de forma simples e próxima: do café da manhã ao brunch de domingo, das fibras ao autocuidado. No consultório, eu faço isso com ti, no teu ritmo.</p>
+    <div class="facts"><span>CRN2 21640</span><span>Formada pela UFCSPA</span><span>Atendimento individual</span></div>
+  </div>
+</section>
+
+<section class="s" id="como">
+  <div class="wrap">
+    <h2>Como <em>funciona</em> a consulta</h2>
+    <p class="intro">Simples, acolhedor e sem julgamento.</p>
+    <div class="steps">
+      <div class="st"><h3>Tu agenda</h3><p>Escolhe o melhor horário pelo link da Laura.</p></div>
+      <div class="st"><h3>A gente conversa</h3><p>Ela entende tua rotina, tua história e o que tu quer mudar.</p></div>
+      <div class="st"><h3>Plano personalizado</h3><p>Construído para a tua realidade, com flexibilidade.</p></div>
+      <div class="st"><h3>Acompanhamento</h3><p>Ajustes ao longo do caminho, para o resultado se manter.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="agenda">
+  <div class="wrap">
+    <h2>Nunca é tarde demais para começar</h2>
+    <p>Agenda o teu horário e dá o primeiro passo para uma relação mais leve com a comida.</p>
+    <a href="https://instagram.com/nutrillauravieira" target="_blank" rel="noopener" class="btn dark">Agendar com a Laura ✦</a>
+    <p class="small">Link de agendamento também na bio do Instagram</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap ft">
+    <span>© 2026 Laura Vieira · Nutricionista · CRN2 21640</span>
+    <a href="https://instagram.com/nutrillauravieira" target="_blank" rel="noopener">@nutrillauravieira</a>
+  </div>
+</footer>
+</body>
+</html>
